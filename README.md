@@ -4,6 +4,7 @@ Vulnerability research and offensive security at [Brickell Technologies](https:/
 
 **Write-ups**
 
+- [CVE-2026-122311: A Namespaced Kyverno Policy Could Take Over the Cluster](https://brickell-tech.com/blog/kyverno-namespaced-cel-policy-path-traversal-cve-2026-122311) (Kyverno, CVSS 3.1 9.9, Critical)
 - [Plus One: Extra Kubernetes Groups in Liqo Peering Certificates (GHSA-rcxf-p9vr-pqpq)](https://brickell-tech.com/blog/liqo-csr-extra-groups-ghsa-rcxf-p9vr-pqpq) (Liqo, CVSS 3.1 9.9, Critical)
 - [Double Booked: Two Pangolin Organizations, One Hostname (GHSA-w92q-9g55-f4r2)](https://brickell-tech.com/blog/pangolin-cross-org-hostname-collision-ghsa-w92q-9g55-f4r2) (Pangolin, CVSS 3.1 8.2, High)
 - [Prefix Not Found: Pre-Auth RCE in Kestra Behind a Context Path (GHSA-f9fr-gp36-h528)](https://brickell-tech.com/blog/kestra-context-path-auth-bypass-ghsa-f9fr-gp36-h528) (Kestra, CVSS 3.1 8.1, High)
